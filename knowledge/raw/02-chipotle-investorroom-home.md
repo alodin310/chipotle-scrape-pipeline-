@@ -34,9 +34,9 @@ Chipotle Mexican Grill (NYSE:CMG) today announced a new addition to its board of
 
 NYSECMG
 
-$35.28
+$37.32
 
-$0.11
+-$0.08
 
 Currency in USD.
 
